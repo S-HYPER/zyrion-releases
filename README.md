@@ -9,7 +9,7 @@
 
 <p align="center">
   Zyrion is a fast, private web browser with <b>Hyperal</b> built in: an AI agent that works right inside your tab.<br>
-  It runs on <b>your own computer, with your own local models</b>. No account, no subscription, nothing sent to the cloud.
+  It works straight away on the <b>S-HYPER server</b>, or <b>entirely on your own computer with your own local models</b>, so nothing leaves your machine. No account and no subscription either way.
 </p>
 
 <p align="center">
@@ -50,27 +50,27 @@ Open any site, press **Ctrl + J**, and tell Hyperal what you need. It reads the 
 
 ## Use your own local models
 
-Hyperal doesn't depend on anyone's servers. It runs on **[Ollama](https://ollama.com)**, right on your computer, with whichever model you choose.
+Out of the box, Hyperal runs on the S-HYPER server, which runs Hyperal 1.0 for you: nothing to install. When it does, the page you're on and your task go to that server. Prefer to keep everything on your machine? Switch Hyperal to **[Ollama](https://ollama.com)**, and it runs right on your computer, with whichever model you choose.
 
-- **Private by design.** Your pages, your tasks and your answers stay on your machine.
-- **Free forever.** No API keys, no credits, no monthly plan.
+- **Private by design.** With local models, your pages, your tasks and your answers stay on your machine.
+- **Free forever.** Local models need no API keys, no credits and no monthly plan.
 - **Any model that can use tools.** Small models for quick answers, bigger ones for harder work. Switch any time from the menu at the bottom of the Hyperal panel, or in Settings.
 - **Fast on a gaming GPU.** On an 8 GB graphics card, an 8B model like Qwen3 8B answers each quiz question in a few seconds.
-- **Or use a server.** Prefer a more powerful machine? Point Zyrion at an S-HYPER server in Settings, under *Where Hyperal runs*.
+- **Switch any time.** Choose *This computer* or *S-HYPER server* in Settings, under *Where Hyperal runs*.
 
 <p align="center">
   <img src="images/local-models.png" alt="The Hyperal panel's model menu open, listing the Ollama models installed on this computer with their sizes" width="900">
   <br><sub>Every Ollama model on your computer shows up in the menu.</sub>
 </p>
 
-**Get started in three steps:**
+**Run Hyperal on your own computer in three steps:**
 
 1. Install [Ollama](https://ollama.com/download).
 2. Download a model that can use tools, for example:
    ```
    ollama pull qwen3:8b
    ```
-3. Open Zyrion, go to any site and press **Ctrl + J**.
+3. In Zyrion, open **Settings → You and Hyperal**, set *Where Hyperal runs* to **This computer**, then go to any site and press **Ctrl + J**.
 
 ## Safety checks that are always on
 
@@ -134,7 +134,7 @@ Get the latest version from the **[Releases page](https://github.com/S-HYPER/zyr
 
 **First open on a Mac:** open the `.dmg` and drag Zyrion to Applications. If macOS says it can't verify Zyrion, open **System Settings → Privacy & Security** and click **Open Anyway**. Mac versions don't update themselves yet: Zyrion tells you when a new version is out, and the **Download** button brings you here.
 
-**For Hyperal:** [Ollama](https://ollama.com) with at least one model that can use tools. A graphics card with 8 GB of memory is recommended for 8B models; smaller models run on most computers.
+**For Hyperal:** nothing extra on the S-HYPER server. To run it on your own computer instead, [Ollama](https://ollama.com) with at least one model that can use tools. A graphics card with 8 GB of memory is recommended for 8B models; smaller models run on most computers.
 
 ## Keyboard shortcuts
 

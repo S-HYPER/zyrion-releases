@@ -19,8 +19,15 @@
 </p>
 
 <p align="center">
-  <img src="images/home.png" alt="Zyrion's home page: a night sky with a search box, an orbit clock, the moon phase, Hyperal's activity and your most visited sites" width="900">
+  <img src="images/home.png" alt="Zyrion's home page in deep space: out-of-focus planets behind a search box, an orbit clock, the moon phase, Hyperal's activity and your most visited sites" width="900">
 </p>
+
+## New in Zyrion 1.1
+
+- **A new look.** The whole browser now matches the startup intro: deep space, with out-of-focus stars and planets behind everything.
+- **A redesigned Hyperal.** Watch it work: a live picture of the tab and every step it takes, its cursor gliding to each thing it clicks, and answers that write themselves in word by word.
+- **Fewer Google CAPTCHAs.** Zyrion now identifies itself to sites exactly as a standard Chromium browser does, and Hyperal does its own web searches on DuckDuckGo.
+- **Smoother updates.** After you press Restart, the update screen stays up while Windows installs, until Zyrion opens again.
 
 ---
 
@@ -33,11 +40,12 @@ Open any site, press **Ctrl + J**, and tell Hyperal what you need. It reads the 
 - **Queue follow-ups.** Type your next request while Hyperal is still working; it starts as soon as the current task finishes.
 - **Pick up where you left off.** A stopped or interrupted task shows a *Continue* card, even after a restart.
 - **It checks its own work.** Before it says a task is finished, Hyperal looks at the page once more to confirm.
-- **You're always in control.** A bar at the bottom of the page shows what Hyperal is doing, with **Take over** and **Stop** buttons (or press **Esc**).
+- **Watch it work.** The panel shows a live picture of the tab after every step, with each step listed underneath. On the page, Hyperal's cursor glides to whatever it's about to click.
+- **You're always in control.** While Hyperal works, a soft blue glow surrounds the page and your clicks stay off it, so you can't knock it off course. A bar at the bottom shows what it's doing, with **Take over** and **Stop** buttons (or press **Esc**).
 
 <p align="center">
-  <img src="images/hyperal.png" alt="Hyperal filling in a science quiz: the answers Mercury and Saturn are typed in, the panel on the right lists each step, and a bar at the bottom says Controlled by Hyperal with Take over and Stop buttons" width="900">
-  <br><sub>Hyperal filling in a fill-in-the-blank quiz. Each step shows in the panel on the right.</sub>
+  <img src="images/hyperal.png" alt="Hyperal filling in a science quiz: a soft blue glow surrounds the page, its cursor is on the Check answers button, the panel on the right shows a live picture of the tab and each step, and a bar at the bottom says Controlled by Hyperal with Take over and Stop buttons" width="900">
+  <br><sub>Hyperal filling in a fill-in-the-blank quiz, with a live picture of the tab and each step in the panel on the right.</sub>
 </p>
 
 ## Use your own local models
@@ -75,12 +83,12 @@ Zyrion draws every part of its own window: tabs, address bar, sidebar, menus and
 | | |
 |---|---|
 | **Sidebar** | New tab, Ask Hyperal and Home, plus your bookmarks, Hyperal's recent missions and your most visited sites. It folds down to a slim rail. |
-| **Home page** | A living night sky with your name, an orbit clock, tonight's moon phase, what Hyperal did today and your favourite sites. |
+| **Home page** | Deep space with your name, an orbit clock, tonight's moon phase, what Hyperal did today and your favourite sites. |
 | **Ad and tracker blocking** | Built in and on by default. The shield in the address bar shows how many were blocked. |
 | **Bookmarks, History, Downloads** | Star a page or press Ctrl + D. History is grouped by day and searchable. Downloads show live progress. |
 | **Tabs** | Drag to reorder, and reopen a closed tab with Ctrl + Shift + T. |
 | **Find in page, zoom, privacy** | Find (Ctrl + F), zoom, Do Not Track, clear browsing data, and permissions per site for location, camera, microphone, notifications and clipboard. |
-| **Automatic updates** | On Windows, Zyrion updates itself in the background and asks you to restart when it's ready. |
+| **Automatic updates** | On Windows, Zyrion updates itself in the background, asks you to restart when it's ready, and keeps its update screen up while it installs. |
 
 <p align="center">
   <img src="images/settings.png" alt="Zyrion's Settings page, showing You and Hyperal, Search engine and On startup" width="900">
@@ -89,7 +97,7 @@ Zyrion draws every part of its own window: tabs, address bar, sidebar, menus and
 
 ## Three themes
 
-**Hyper** is the night sky shown above. **Dark** is plain charcoal. **Light** is clean and bright. Switch instantly in *Settings → Appearance*.
+**Hyper** is the deep space shown above, the same look as the startup intro. **Dark** is plain charcoal. **Light** is clean and bright. Switch instantly in *Settings → Appearance*.
 
 <table>
   <tr>

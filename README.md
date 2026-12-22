@@ -22,6 +22,13 @@
   <img src="images/home.png" alt="Zyrion's home page in deep space: out-of-focus planets behind a search box, an orbit clock, the moon phase, Hyperal's activity and your most visited sites" width="900">
 </p>
 
+## New in Zyrion 1.1.2
+
+- **The shield.** Click it in the address bar to see what's blocked, or turn protection off for just the site you're on.
+- **Much stronger protection.** Far more ads and trackers blocked, plus warnings before scam sites and risky downloads. [See how it protects you](#protection-that-stays-out-of-your-way).
+- **Signing in works everywhere it should.** "Sign in with..." windows open, finish and close properly.
+- **More than thirty fixes,** from right-click menus and page zoom to find in page and "Continue where you left off".
+
 ## New in Zyrion 1.1
 
 - **A new look.** The whole browser now matches the startup intro: deep space, with out-of-focus stars and planets behind everything.
@@ -76,6 +83,22 @@ Out of the box, Hyperal runs on the S-HYPER server, which runs Hyperal 1.0 for y
 
 Hyperal **never types passwords, verification codes or card details**, and it **asks you first** before it buys something, sends something, signs in or leaves the site you're on. These checks can't be turned off.
 
+## Protection that stays out of your way
+
+Zyrion blocks **98% of the ads and trackers** on the [Turtlecute ad block test](https://adblock.turtlecute.org/) (127 of 130, December 2026), straight after installing, with no extensions.
+
+<p align="center">
+  <img src="images/shield.png" alt="NASA's Saturn page in Zyrion with the shield panel open: protection is on, 3 ads and trackers blocked, and switches for ads and trackers, tracking cookies and scripts" width="900">
+  <br><sub>One click on the shield shows what was blocked. If a site looks broken, turn protection off just there.</sub>
+</p>
+
+- **Ads and trackers.** Blocked with well-known public lists that refresh every day.
+- **Tracking cookies.** Companies can't follow you from site to site, and trackers hidden in links are cut out. Sites you use yourself keep working inside other pages.
+- **Scam and virus sites.** Zyrion warns you before a reported site opens. The check happens on your computer, so the addresses you visit aren't sent anywhere for it.
+- **Risky downloads.** It asks before keeping files that are disguised as something else or often carry viruses.
+- **Secure connections first.** It tries the secure version of a site, and shows an open lock when there isn't one.
+- **No surprise pop-ups.** A new window only opens when you clicked something.
+
 ## A real browser, not a wrapper
 
 Zyrion draws every part of its own window: tabs, address bar, sidebar, menus and pages. You won't see a trace of a stock browser.
@@ -84,9 +107,9 @@ Zyrion draws every part of its own window: tabs, address bar, sidebar, menus and
 |---|---|
 | **Sidebar** | New tab, Ask Hyperal and Home, plus your bookmarks, Hyperal's recent missions and your most visited sites. It folds down to a slim rail. |
 | **Home page** | Deep space with your name, an orbit clock, tonight's moon phase, what Hyperal did today and your favourite sites. |
-| **Ad and tracker blocking** | Built in and on by default. The shield in the address bar shows how many were blocked. |
+| **Ad and tracker blocking** | Built in and on by default. Click the shield in the address bar to see the count and switch things on or off per site. |
 | **Bookmarks, History, Downloads** | Star a page or press Ctrl + D. History is grouped by day and searchable. Downloads show live progress. |
-| **Tabs** | Drag to reorder, and reopen a closed tab with Ctrl + Shift + T. |
+| **Tabs** | Drag to reorder, and reopen a closed tab with Ctrl + Shift + T. Links from other apps open in the window you already have. |
 | **Find in page, zoom, privacy** | Find (Ctrl + F), zoom, Do Not Track, clear browsing data, and permissions per site for location, camera, microphone, notifications and clipboard. |
 | **Automatic updates** | On Windows, Zyrion updates itself in the background, asks you to restart when it's ready, and keeps its update screen up while it installs. |
 

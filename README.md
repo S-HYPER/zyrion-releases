@@ -93,7 +93,7 @@ Zyrion blocks **98% of the ads and trackers** on the [Turtlecute ad block test](
 </p>
 
 - **Ads and trackers.** Blocked with well-known public lists that refresh every day.
-- **Tracking cookies.** Companies can't follow you from site to site, and trackers hidden in links are cut out. Sites you use yourself keep working inside other pages.
+- **Tracking cookies.** Removed, along with the trackers hidden in links, so it's much harder for companies to follow you from site to site. Sites you use yourself keep working inside other pages.
 - **Scam and virus sites.** Zyrion warns you before a reported site opens. The check happens on your computer, so the addresses you visit aren't sent anywhere for it.
 - **Risky downloads.** It asks before keeping files that are disguised as something else or often carry viruses.
 - **Secure connections first.** It tries the secure version of a site, and shows an open lock when there isn't one.
